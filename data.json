@@ -84,7 +84,7 @@
   },
   "social_sources": {
     "schema_version": 1,
-    "collected_at": "2026-12-07T10:10:01.709535+08:00",
+    "collected_at": "2026-12-07T10:40:03.696072+08:00",
     "window_hours": 24,
     "collector": "OpenBiliClaw本地桥",
     "requires_local_computer": true,
