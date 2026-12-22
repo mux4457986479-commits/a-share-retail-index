@@ -123,15 +123,15 @@
   },
   "schema_version": 1,
   "model": "retail-v1.0",
-  "generated_at": "2026-12-22T23:12:36.382205+08:00",
+  "generated_at": "2026-12-22T23:51:28.730069+08:00",
   "summary": {
     "date": "2026-12-22",
-    "collected_at": "2026-12-22T23:12:36.382205+08:00",
+    "collected_at": "2026-12-22T23:51:28.730069+08:00",
     "score": null,
     "community": null,
     "trade": 37.29626686542742,
-    "posts": 1305,
-    "market_posts": 340,
+    "posts": 1248,
+    "market_posts": 279,
     "platforms": 2,
     "coverage": "社区分类和跨平台抽样尚未通过验证；暂停社区分及综合分，交易因子单独展示。社交桥样本单独披露，不冒充全体散户。",
     "model": "retail-v1.0",
@@ -139,13 +139,13 @@
   },
   "intraday": {
     "date": "2026-12-22",
-    "collected_at": "2026-12-22T23:12:36.382205+08:00",
+    "collected_at": "2026-12-22T23:51:28.730069+08:00",
     "community": null,
-    "n": 340,
+    "n": 279,
     "platforms": 2,
     "reliable": false,
-    "chase": 0.5882352941176471,
-    "panic": 2.3529411764705883,
+    "chase": 0.7168458781362007,
+    "panic": 2.150537634408602,
     "note": "当日社区样本，未与上一交易日交易分合成",
     "sentiment_validated": false
   },
@@ -413,12 +413,12 @@
     },
     {
       "date": "2026-12-22",
-      "collected_at": "2026-12-22T23:12:36.382205+08:00",
+      "collected_at": "2026-12-22T23:51:28.730069+08:00",
       "score": null,
       "community": null,
       "trade": 37.29626686542742,
-      "posts": 1305,
-      "market_posts": 340,
+      "posts": 1248,
+      "market_posts": 279,
       "platforms": 2,
       "coverage": "可计算研究指数",
       "model": "retail-v1.0",
@@ -680,13 +680,13 @@
     },
     {
       "date": "2026-12-22",
-      "collected_at": "2026-12-22T23:12:36.382205+08:00",
+      "collected_at": "2026-12-22T23:51:28.730069+08:00",
       "community": null,
-      "n": 340,
+      "n": 279,
       "platforms": 2,
       "reliable": false,
-      "chase": 0.5882352941176471,
-      "panic": 2.3529411764705883,
+      "chase": 0.7168458781362007,
+      "panic": 2.150537634408602,
       "note": "当日社区样本，未与上一交易日交易分合成",
       "sentiment_validated": false
     }
@@ -697,64 +697,64 @@
       "score": null,
       "qualified": 2,
       "reliable": false,
-      "n": 340,
-      "chase": 0.5882352941176471,
-      "panic": 2.3529411764705883,
+      "n": 279,
+      "chase": 0.7168458781362007,
+      "panic": 2.150537634408602,
       "novice": 0.0,
-      "bull": 21,
-      "bear": 27,
+      "bull": 15,
+      "bear": 20,
       "neutral": null,
       "coverage": "跨平台样本达标",
-      "unclassified_or_mixed": 292,
-      "directional_match_pct": 14.117647058823529
+      "unclassified_or_mixed": 244,
+      "directional_match_pct": 12.544802867383513
     },
     {
       "topic": "国产算力",
       "score": null,
       "qualified": 2,
       "reliable": false,
-      "n": 217,
+      "n": 220,
       "chase": 0.0,
-      "panic": 1.3824884792626728,
+      "panic": 1.3636363636363635,
       "novice": 0.0,
-      "bull": 14,
+      "bull": 15,
       "bear": 15,
       "neutral": null,
       "coverage": "跨平台样本达标",
-      "unclassified_or_mixed": 188,
-      "directional_match_pct": 13.36405529953917
+      "unclassified_or_mixed": 190,
+      "directional_match_pct": 13.636363636363637
     },
     {
       "topic": "PCB与电子材料",
       "score": null,
       "qualified": 2,
       "reliable": false,
-      "n": 287,
+      "n": 286,
       "chase": 0.0,
-      "panic": 3.832752613240418,
+      "panic": 3.8461538461538463,
       "novice": 0.0,
       "bull": 21,
-      "bear": 36,
+      "bear": 37,
       "neutral": null,
       "coverage": "跨平台样本达标",
-      "unclassified_or_mixed": 230,
-      "directional_match_pct": 19.860627177700348
+      "unclassified_or_mixed": 228,
+      "directional_match_pct": 20.27972027972028
     },
     {
       "topic": "光通信",
       "score": null,
       "qualified": 2,
       "reliable": false,
-      "n": 198,
-      "chase": 0.5050505050505051,
-      "panic": 3.5353535353535355,
+      "n": 200,
+      "chase": 0.5,
+      "panic": 3.5,
       "novice": 0.0,
       "bull": 13,
-      "bear": 21,
+      "bear": 18,
       "neutral": null,
       "coverage": "跨平台样本达标",
-      "unclassified_or_mixed": 164,
-      "directional_match_pct": 17.171717171717173
+      "unclassified_or_mixed": 169,
+      "directional_match_pct": 15.5
     },
     {
       "topic": "半导体材料",
@@ -781,53 +781,53 @@
       "chase": 0.4784688995215311,
       "panic": 1.9138755980861244,
       "novice": 0.0,
-      "bull": 7,
+      "bull": 8,
       "bear": 22,
       "neutral": null,
       "coverage": "跨平台样本达标",
-      "unclassified_or_mixed": 180,
-      "directional_match_pct": 13.875598086124402
+      "unclassified_or_mixed": 179,
+      "directional_match_pct": 14.354066985645932
     }
   ],
   "intraday_groups": [
     {
       "topic": "大盘",
       "score": null,
-      "n": 340,
+      "n": 279,
       "qualified": 2,
       "reliable": false,
-      "chase": 0.5882352941176471,
-      "panic": 2.3529411764705883,
+      "chase": 0.7168458781362007,
+      "panic": 2.150537634408602,
       "novice": 0.0
     },
     {
       "topic": "国产算力",
       "score": null,
-      "n": 217,
+      "n": 220,
       "qualified": 2,
       "reliable": false,
       "chase": 0.0,
-      "panic": 1.3824884792626728,
+      "panic": 1.3636363636363635,
       "novice": 0.0
     },
     {
       "topic": "PCB与电子材料",
       "score": null,
-      "n": 287,
+      "n": 286,
       "qualified": 2,
       "reliable": false,
       "chase": 0.0,
-      "panic": 3.832752613240418,
+      "panic": 3.8461538461538463,
       "novice": 0.0
     },
     {
       "topic": "光通信",
       "score": null,
-      "n": 198,
+      "n": 200,
       "qualified": 2,
       "reliable": false,
-      "chase": 0.5050505050505051,
-      "panic": 3.5353535353535355,
+      "chase": 0.5,
+      "panic": 3.5,
       "novice": 0.0
     },
     {
@@ -871,34 +871,34 @@
     {
       "topic": "大盘",
       "platform": "东方财富股吧",
-      "n": 215,
+      "n": 152,
       "score": null,
-      "chase": 0.9302325581395349,
-      "panic": 2.7906976744186047,
+      "chase": 1.3157894736842106,
+      "panic": 3.289473684210526,
       "novice": 0.0,
-      "bull": 15,
-      "bear": 18,
+      "bull": 8,
+      "bear": 11,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 182,
-      "directional_match_pct": 15.348837209302326
+      "unclassified_or_mixed": 133,
+      "directional_match_pct": 12.5
     },
     {
       "topic": "大盘",
       "platform": "新浪股吧",
-      "n": 125,
+      "n": 127,
       "score": null,
       "chase": 0.0,
-      "panic": 1.6,
+      "panic": 0.7874015748031497,
       "novice": 0.0,
-      "bull": 6,
+      "bull": 7,
       "bear": 9,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 110,
-      "directional_match_pct": 12.0
+      "unclassified_or_mixed": 111,
+      "directional_match_pct": 12.598425196850394
     },
     {
       "topic": "大盘",
@@ -951,18 +951,18 @@
     {
       "topic": "国产算力",
       "platform": "东方财富股吧",
-      "n": 189,
+      "n": 191,
       "score": null,
       "chase": 0.0,
-      "panic": 1.5873015873015872,
+      "panic": 1.5706806282722514,
       "novice": 0.0,
-      "bull": 12,
+      "bull": 13,
       "bear": 14,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 163,
-      "directional_match_pct": 13.756613756613756
+      "unclassified_or_mixed": 164,
+      "directional_match_pct": 14.136125654450261
     },
     {
       "topic": "国产算力",
@@ -983,7 +983,7 @@
     {
       "topic": "国产算力",
       "platform": "淘股吧",
-      "n": 28,
+      "n": 29,
       "score": null,
       "chase": 0.0,
       "panic": 0.0,
@@ -993,8 +993,8 @@
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 25,
-      "directional_match_pct": 10.714285714285714
+      "unclassified_or_mixed": 26,
+      "directional_match_pct": 10.344827586206897
     },
     {
       "topic": "国产算力",
@@ -1031,18 +1031,18 @@
     {
       "topic": "PCB与电子材料",
       "platform": "东方财富股吧",
-      "n": 274,
+      "n": 273,
       "score": null,
       "chase": 0.0,
-      "panic": 3.6496350364963503,
+      "panic": 3.663003663003663,
       "novice": 0.0,
       "bull": 19,
-      "bear": 33,
+      "bear": 34,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 222,
-      "directional_match_pct": 18.978102189781023
+      "unclassified_or_mixed": 220,
+      "directional_match_pct": 19.413919413919412
     },
     {
       "topic": "PCB与电子材料",
@@ -1111,18 +1111,18 @@
     {
       "topic": "光通信",
       "platform": "东方财富股吧",
-      "n": 169,
+      "n": 171,
       "score": null,
       "chase": 0.0,
-      "panic": 3.5502958579881656,
+      "panic": 3.508771929824561,
       "novice": 0.0,
       "bull": 13,
-      "bear": 17,
+      "bear": 15,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 139,
-      "directional_match_pct": 17.75147928994083
+      "unclassified_or_mixed": 143,
+      "directional_match_pct": 16.374269005847953
     },
     {
       "topic": "光通信",
@@ -1149,12 +1149,12 @@
       "panic": 3.4482758620689653,
       "novice": 0.0,
       "bull": 0,
-      "bear": 4,
+      "bear": 3,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 25,
-      "directional_match_pct": 13.793103448275861
+      "unclassified_or_mixed": 26,
+      "directional_match_pct": 10.344827586206897
     },
     {
       "topic": "光通信",
@@ -1276,13 +1276,13 @@
       "chase": 0.5128205128205128,
       "panic": 2.051282051282051,
       "novice": 0.0,
-      "bull": 7,
+      "bull": 8,
       "bear": 21,
       "neutral": null,
       "status": "已采集",
       "reliable": false,
-      "unclassified_or_mixed": 167,
-      "directional_match_pct": 14.35897435897436
+      "unclassified_or_mixed": 166,
+      "directional_match_pct": 14.871794871794872
     },
     {
       "topic": "存储",
@@ -1337,52 +1337,52 @@
     {
       "topic": "大盘",
       "platform": "eastmoney",
-      "n": 215,
+      "n": 152,
       "score": null,
-      "chase": 0.9302325581395349,
-      "panic": 2.7906976744186047,
+      "chase": 1.3157894736842106,
+      "panic": 3.289473684210526,
       "novice": 0.0,
-      "bull": 15,
-      "bear": 18,
+      "bull": 8,
+      "bear": 11,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 182,
-      "directional_match_pct": 15.348837209302326
+      "unclassified_or_mixed": 133,
+      "directional_match_pct": 12.5
     },
     {
       "topic": "大盘",
       "platform": "sina",
-      "n": 125,
+      "n": 127,
       "score": null,
       "chase": 0.0,
-      "panic": 1.6,
+      "panic": 0.7874015748031497,
       "novice": 0.0,
-      "bull": 6,
+      "bull": 7,
       "bear": 9,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 110,
-      "directional_match_pct": 12.0
+      "unclassified_or_mixed": 111,
+      "directional_match_pct": 12.598425196850394
     },
     {
       "topic": "国产算力",
       "platform": "eastmoney",
-      "n": 189,
+      "n": 191,
       "score": null,
       "chase": 0.0,
-      "panic": 1.5873015873015872,
+      "panic": 1.5706806282722514,
       "novice": 0.0,
-      "bull": 12,
+      "bull": 13,
       "bear": 14,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 163,
-      "directional_match_pct": 13.756613756613756
+      "unclassified_or_mixed": 164,
+      "directional_match_pct": 14.136125654450261
     },
     {
       "topic": "国产算力",
       "platform": "taoguba",
-      "n": 28,
+      "n": 29,
       "score": null,
       "chase": 0.0,
       "panic": 0.0,
@@ -1391,23 +1391,23 @@
       "bear": 1,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 25,
-      "directional_match_pct": 10.714285714285714
+      "unclassified_or_mixed": 26,
+      "directional_match_pct": 10.344827586206897
     },
     {
       "topic": "PCB与电子材料",
       "platform": "eastmoney",
-      "n": 274,
+      "n": 273,
       "score": null,
       "chase": 0.0,
-      "panic": 3.6496350364963503,
+      "panic": 3.663003663003663,
       "novice": 0.0,
       "bull": 19,
-      "bear": 33,
+      "bear": 34,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 222,
-      "directional_match_pct": 18.978102189781023
+      "unclassified_or_mixed": 220,
+      "directional_match_pct": 19.413919413919412
     },
     {
       "topic": "PCB与电子材料",
@@ -1427,17 +1427,17 @@
     {
       "topic": "光通信",
       "platform": "eastmoney",
-      "n": 169,
+      "n": 171,
       "score": null,
       "chase": 0.0,
-      "panic": 3.5502958579881656,
+      "panic": 3.508771929824561,
       "novice": 0.0,
       "bull": 13,
-      "bear": 17,
+      "bear": 15,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 139,
-      "directional_match_pct": 17.75147928994083
+      "unclassified_or_mixed": 143,
+      "directional_match_pct": 16.374269005847953
     },
     {
       "topic": "光通信",
@@ -1448,11 +1448,11 @@
       "panic": 3.4482758620689653,
       "novice": 0.0,
       "bull": 0,
-      "bear": 4,
+      "bear": 3,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 25,
-      "directional_match_pct": 13.793103448275861
+      "unclassified_or_mixed": 26,
+      "directional_match_pct": 10.344827586206897
     },
     {
       "topic": "半导体材料",
@@ -1477,12 +1477,12 @@
       "chase": 0.5128205128205128,
       "panic": 2.051282051282051,
       "novice": 0.0,
-      "bull": 7,
+      "bull": 8,
       "bear": 21,
       "neutral": null,
       "reliable": false,
-      "unclassified_or_mixed": 167,
-      "directional_match_pct": 14.35897435897436
+      "unclassified_or_mixed": 166,
+      "directional_match_pct": 14.871794871794872
     },
     {
       "topic": "存储",
@@ -2164,6 +2164,16 @@
   "statuses": [
     {
       "topic": "大盘",
+      "code": "zssz399001",
+      "platform": "taoguba",
+      "url": "https://www.tgb.cn/quotes/sz399001",
+      "status": "成功",
+      "raw_count": 20,
+      "filtered_count": 20,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "大盘",
       "code": "zssh000001",
       "platform": "taoguba",
       "url": "https://www.tgb.cn/quotes/sh000001",
@@ -2175,31 +2185,11 @@
     {
       "topic": "大盘",
       "code": "zssz399001",
-      "platform": "taoguba",
-      "url": "https://www.tgb.cn/quotes/sz399001",
-      "status": "成功",
-      "raw_count": 20,
-      "filtered_count": 20,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "大盘",
-      "code": "zssz399001",
       "platform": "eastmoney",
       "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssz399001&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
       "status": "成功",
       "raw_count": 200,
-      "filtered_count": 81,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "大盘",
-      "code": "zssz399006",
-      "platform": "taoguba",
-      "url": "https://www.tgb.cn/quotes/sz399006",
-      "status": "成功",
-      "raw_count": 20,
-      "filtered_count": 17,
+      "filtered_count": 78,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2207,9 +2197,19 @@
       "code": "zssh000001",
       "platform": "eastmoney",
       "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=zssh000001&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
+      "status": "失败",
+      "raw_count": null,
+      "filtered_count": 0,
+      "note": "Remote end closed connection without response"
+    },
+    {
+      "topic": "国产算力",
+      "code": "688256",
+      "platform": "taoguba",
+      "url": "https://www.tgb.cn/quotes/sh688256",
       "status": "成功",
-      "raw_count": 200,
-      "filtered_count": 70,
+      "raw_count": 20,
+      "filtered_count": 20,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2224,32 +2224,32 @@
     },
     {
       "topic": "国产算力",
-      "code": "688041",
-      "platform": "taoguba",
-      "url": "https://www.tgb.cn/quotes/sh688041",
-      "status": "成功",
-      "raw_count": 20,
-      "filtered_count": 18,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "国产算力",
-      "code": "688256",
-      "platform": "taoguba",
-      "url": "https://www.tgb.cn/quotes/sh688256",
-      "status": "成功",
-      "raw_count": 20,
-      "filtered_count": 20,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "国产算力",
       "code": "688256",
       "platform": "eastmoney",
       "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688256&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
       "status": "成功",
       "raw_count": 200,
-      "filtered_count": 108,
+      "filtered_count": 109,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "大盘",
+      "code": "zssz399006",
+      "platform": "taoguba",
+      "url": "https://www.tgb.cn/quotes/sz399006",
+      "status": "成功",
+      "raw_count": 20,
+      "filtered_count": 17,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "国产算力",
+      "code": "688041",
+      "platform": "taoguba",
+      "url": "https://www.tgb.cn/quotes/sh688041",
+      "status": "成功",
+      "raw_count": 20,
+      "filtered_count": 19,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2259,7 +2259,7 @@
       "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688041&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
       "status": "成功",
       "raw_count": 200,
-      "filtered_count": 136,
+      "filtered_count": 135,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2274,22 +2274,12 @@
     },
     {
       "topic": "PCB与电子材料",
-      "code": "600183",
-      "platform": "taoguba",
-      "url": "https://www.tgb.cn/quotes/sh600183",
-      "status": "成功",
-      "raw_count": 20,
-      "filtered_count": 20,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "PCB与电子材料",
       "code": "002463",
       "platform": "eastmoney",
       "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=002463&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
       "status": "成功",
       "raw_count": 200,
-      "filtered_count": 154,
+      "filtered_count": 153,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2300,6 +2290,26 @@
       "status": "成功",
       "raw_count": 200,
       "filtered_count": 139,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "PCB与电子材料",
+      "code": "600183",
+      "platform": "taoguba",
+      "url": "https://www.tgb.cn/quotes/sh600183",
+      "status": "成功",
+      "raw_count": 20,
+      "filtered_count": 20,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "光通信",
+      "code": "300308",
+      "platform": "eastmoney",
+      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300308&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
+      "status": "成功",
+      "raw_count": 204,
+      "filtered_count": 98,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2314,26 +2324,6 @@
     },
     {
       "topic": "光通信",
-      "code": "300308",
-      "platform": "eastmoney",
-      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300308&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
-      "status": "成功",
-      "raw_count": 202,
-      "filtered_count": 100,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "光通信",
-      "code": "300394",
-      "platform": "eastmoney",
-      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300394&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
-      "status": "成功",
-      "raw_count": 201,
-      "filtered_count": 83,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "光通信",
       "code": "300394",
       "platform": "taoguba",
       "url": "https://www.tgb.cn/quotes/sz300394",
@@ -2343,13 +2333,13 @@
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
-      "topic": "半导体材料",
-      "code": "688019",
+      "topic": "光通信",
+      "code": "300394",
       "platform": "eastmoney",
-      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688019&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
+      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=300394&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
       "status": "成功",
-      "raw_count": 200,
-      "filtered_count": 113,
+      "raw_count": 201,
+      "filtered_count": 84,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2383,6 +2373,26 @@
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
+      "topic": "半导体材料",
+      "code": "688019",
+      "platform": "eastmoney",
+      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=688019&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
+      "status": "成功",
+      "raw_count": 200,
+      "filtered_count": 113,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "存储",
+      "code": "603986",
+      "platform": "eastmoney",
+      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=603986&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
+      "status": "成功",
+      "raw_count": 200,
+      "filtered_count": 138,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
       "topic": "存储",
       "code": "603986",
       "platform": "taoguba",
@@ -2413,33 +2423,13 @@
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
-      "topic": "存储",
-      "code": "603986",
-      "platform": "eastmoney",
-      "url": "https://gbapi.eastmoney.com/webarticlelist/api/Article/Articlelist?code=603986&sorttype=1&ps=100&p=2&from=CommonBaPost&version=200&product=Guba&plat=Web",
-      "status": "成功",
-      "raw_count": 200,
-      "filtered_count": 137,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
-      "topic": "大盘",
-      "code": "zssh000001",
-      "platform": "sina",
-      "url": "https://guba.sina.cn/api/?s=h5bar&bid=9279&num=50",
-      "status": "成功",
-      "raw_count": 49,
-      "filtered_count": 43,
-      "note": "有页数上限；非全量社区，非随机抽样"
-    },
-    {
       "topic": "大盘",
       "code": "zssz399006",
       "platform": "sina",
       "url": "https://guba.sina.cn/api/?s=h5bar&bid=9394&num=50",
       "status": "成功",
-      "raw_count": 49,
-      "filtered_count": 42,
+      "raw_count": 50,
+      "filtered_count": 43,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2450,6 +2440,16 @@
       "status": "成功",
       "raw_count": 49,
       "filtered_count": 41,
+      "note": "有页数上限；非全量社区，非随机抽样"
+    },
+    {
+      "topic": "大盘",
+      "code": "zssh000001",
+      "platform": "sina",
+      "url": "https://guba.sina.cn/api/?s=h5bar&bid=9279&num=50",
+      "status": "成功",
+      "raw_count": 48,
+      "filtered_count": 45,
       "note": "有页数上限；非全量社区，非随机抽样"
     },
     {
@@ -2480,6 +2480,654 @@
   "posts": [
     {
       "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "今天回到家，煮了点面吃，一边吃面一边哭，泪水滴落在碗里，没有开灯",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813328982.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "当初记得有媒体总说，别光站在那里，要站在光里！现在好了，高位买的估计现在都光着站",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328882.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "一千家都是红的，为啥不买呢？是不喜欢嘛",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180191"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "估计再下跌50%都不便宜",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "下跌",
+      "url": "https://guba.eastmoney.com/news,300308,1813328829.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "达子这个正主都没怎么跌，我们跌个啥？还有他们前几天涨了10几个点了，我们连续跌了",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328811.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "3月6号原油上次86美金，宝丰能源28.34",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328437.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "为什么买的总是一买就大跌，超低的跌，追趋势的跌，长期持仓还是跌。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813328366.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "相比科技股，我宁愿买妖股，反而妖股还亏不了，买科技股是腰斩，腰斩，再腰斩。",
+      "direction": 0,
+      "chase": false,
+      "panic": true,
+      "novice": false,
+      "evidence": "腰斩",
+      "url": "https://guba.eastmoney.com/news,300308,1813328297.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "明天必定逆势做局下套，美国加息周期，AI企业自由现金流撑不住，科技股压根就不便宜，人心惶惶。天不时地不利。自求保命",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178652"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "人气终于在100以后了，那就对了，什么时候人气在500-600就差不多了，先看到",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813328027.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "什么时候觉醒",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327960.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "国家队，各机构主力好好睁开你们的狗眼看看美股纳斯达克，人家前几天连续大涨了 7-8 个点，今晚也没怎么跌啊！现在还在努力的拉回来[辣眼睛]不",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "大涨",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178650"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "明年5元以下的股会不会都退市",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813327809.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "时间会证明算力和光模块的",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327770.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "如果回到200以下，大概率是黄金坑~~~我再买点",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "黄金坑",
+      "url": "https://guba.eastmoney.com/news,603986,1813327470.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "现在美股光模块大跌11%",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327467.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "今天冬至，主力要吃饺子要韭菜馅，懂的，所以先剁（抱高）再割",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327328.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "macd还是红的有啥说法吗",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813327264.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "20年前没A1，老百姓挣钱更容易",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813327222.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "美股科技涨你大跌，美股科技跌你野跌，你就是一坨使",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327127.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "马的，已经2.5折了，还要抱着杀！这是要让所有韭菜都家破人亡",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327050.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "前几天还说愿意？怎么又不同意芯片出口？什么意思啊",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813326954.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "国产算力",
+      "text": "还去给茅台争股王吗？",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,688256,1813326856.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "要买就买纳指",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178640"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "看没看到，一个月只有五根绿柱？臭不要脸",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178638"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "稀土法案抓紧搬出来",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178637"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "投资选错国家，投一百年也是白干。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178636"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "这样一看，是不是光站在那里了？",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813326265.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "20个跌停什么价",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,603986,1813326221.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "PCB与电子材料",
+      "text": "达子今晚竟然没跌停。。。那我们白天跌停算什么？？？白跌了。。。为了不白跌和脸面。",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,600183,1813326142.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "A股啊10年磨一剑，现在可好比10年前还低",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180184"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "只要明天来个大阳线，又有人说924的。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178635"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "站在山顶的人，不晓得风大不大。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813326028.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "要教育子女不要投资A股了，价值投资首选纳斯达克",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180183"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "MD砂仁猪心",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325880.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每次都大忽悠“喊狼来了”，这真的很令人失望！！！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178634"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "明天过160。大红大紫。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325829.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "今天冬至买了盘绿色的菲菜饺子",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325696.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "这波对美国必须反制，停止向美国出口光模块，光纤，高端PCB！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325583.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "最多只值50元",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325514.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "光通信",
+      "text": "22亿居流入前三，新易盛-32.42亿、 中际旭创 -31.39亿、东山精密-20.99亿居",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sz300308"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "电子通信计算机，这些科技股，注定的趋势，不要去怀疑。大家赶快去医药，尤其传统医药",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325402.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每年12月底–1月初，暴跌",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "暴跌",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180182"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "芯片半导体伪科技股雪上加霜",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325352.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "明天2199",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325301.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "国产算力",
+      "text": "反弹到千元居然没多少人出手！惜筹可敬！人气龙头可影响大巿情绪！",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "反弹",
+      "url": "https://guba.eastmoney.com/news,688256,1813325234.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "一个多月的平台跌破了，支撑变压力了，还有人说明天反包，真的不知道这些人脑子长在哪",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325183.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "漂亮国光通信模块跌幅第一！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325097.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "Lumentum英伟达连涨三天我们就开始连跌三天了今天L大跌英大跌那我们明天岂不",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325055.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "赢钱的大资金大佬半年前都走光光了他们现在就张着大盆口在旁边看戏了并随时准备吸带血筹码！！中国散户股民太可怜被它们哨子一吹就拼命往里冲接它们手",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178631"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "你们觉得明天3600守得住吗wb-2-2",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178630"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "PCB与电子材料",
+      "text": "这是个什么，英伟达涨的时候他不跟，一点坏消息就跌停，这是个不健康的市场",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,002463,1813324953.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "趋势不变100块下面",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813324843.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "光通信",
+      "text": "股用真金白银投票：新易盛-11.06%、 中际旭创 -9.91%（成交额全A第一）、天孚通信",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sz300308"
+    },
+    {
+      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "别慌，这就是慢牛",
@@ -2577,18 +3225,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "$上证指数(SH000001)$",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323679.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "你被拖后腿了",
       "direction": 0,
@@ -2649,18 +3285,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "珍惜生命远离股市，警钟长鸣！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323330.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "今晚美盘纳指、费半、各大科技巨头全面暴跌，生益股东们，请备好纸巾，九点半准时开哭",
       "direction": -1,
@@ -2669,30 +3293,6 @@
       "novice": false,
       "evidence": "暴跌",
       "url": "https://guba.eastmoney.com/news,600183,1813323213.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "全网都在说假摔，那就真摔一下",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323193.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "撑死你们韭菜饺子，拿去吧",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323165.html"
     },
     {
       "date": "2026-12-22",
@@ -2717,18 +3317,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180181"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "横久必跌，下杀开始了，趋势形成了已经",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323045.html"
     },
     {
       "date": "2026-12-22",
@@ -2769,18 +3357,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今年就这样了，别无他法。破位向下。看明年能不能反转",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "破位",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323021.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "这不纯纯臭gs一坨吗短期看300，长期看30",
       "direction": 0,
@@ -2816,18 +3392,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "提前几天就说了，大雪纷飞，冬至将近，懂的都懂。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322880.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "恶心至极，当然，我说的是股市",
@@ -2853,18 +3417,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3255左右就是底",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322703.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "早上冲高没有走，跌两个多点的时候果断清仓了！幸好管住手没有中途接回来，现在看美股",
       "direction": -1,
@@ -2873,54 +3425,6 @@
       "novice": false,
       "evidence": "清仓、清仓",
       "url": "https://guba.eastmoney.com/news,300394,1813322683.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "祖训……不要玩股票！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322664.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "春节后一个月会有行情，现在无任何行情，大家歇一歇",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322654.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天如果包不了今天的阴线就清仓，这个星期站不3690也清仓，两个条件必须都达到，",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "清仓、清仓",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322639.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "感觉今天是诱空，故意破位，吓走一波冬至韭菜，今晚纳指低开高走，明天韩日大幅高开，",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "破位",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322379.html"
     },
     {
       "date": "2026-12-22",
@@ -2945,30 +3449,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178620"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "东西必将成为长期翘翘板态势，难以同频共振双子星",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322115.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "这是选择方向了吗",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322044.html"
     },
     {
       "date": "2026-12-22",
@@ -2998,13 +3478,13 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
-      "text": "OpenAI估算，在处理相同流量时，GPT-Ada编写的软件有望将1亿美元的硬件",
+      "text": "这是选择方向了吗",
       "direction": 0,
       "chase": false,
       "panic": false,
       "novice": false,
       "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321985.html"
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813322000.html"
     },
     {
       "date": "2026-12-22",
@@ -3081,18 +3561,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3540真的要来了吗？之前评价的3540-3698，稍微评价高了，修改一下，35",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321685.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "能A上去不A下来的，目前在a股似乎只有一个茅台。。。没有第二个！",
       "direction": 0,
@@ -3165,18 +3633,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "所谓牛伞就是就是乱中取胜脚底猪油涂满我在《龙虎榜扒完我倒吸凉气：章盟主带头跑路，",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321231.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "刚才听了恩公的直播，这次硬件端应该全完了！连达爹都要被大模型搞四了！！这些光模块",
       "direction": 0,
@@ -3221,6 +3677,18 @@
       "novice": false,
       "evidence": "暴跌",
       "url": "https://guba.eastmoney.com/news,600183,1813321048.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "图纸变成实物，那也只是一张 PPT。还有 海光信息 、寒武纪、龙芯中科，是做芯片 “大脑”",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
     },
     {
       "date": "2026-12-22",
@@ -3321,18 +3789,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天天王老子来了也是低开",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813320582.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "以为英伟达要跌20个点呢",
       "direction": 0,
@@ -3417,18 +3873,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "PCB与电子材料",
-      "text": "按大A白天跌幅，达子晚上怎么不得跌七八个点。。。感觉比预期中强啊，今晚不会翻红吧",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,600183,1813320196.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "我们小散不要站在光里了，已经光着了，现在光着还有人看，以后光着也没人看了。",
       "direction": 0,
@@ -3473,18 +3917,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178610"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "前几天美股连续大涨三天都没跟顺势而上",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "大涨",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319754.html"
     },
     {
       "date": "2026-12-22",
@@ -3549,18 +3981,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今天跌的不应该，明天跌的顺理成章",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319277.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "明天，寒王将强势崛起！相信寒王",
       "direction": 0,
@@ -3597,18 +4017,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "市值排名前十万一10合计约20万亿，拉升1%不足以护盘。更有效并建立信心的方式可",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319117.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "暴风雨来临前的宁静，我是美女大学生明天让我先走，爱你们哟",
       "direction": 0,
@@ -3617,18 +4025,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813319114.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "老美好不容易跌下来的，三天涨回去了，我们好不容易涨两天，得用十天半月砸。中国股市",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319112.html"
     },
     {
       "date": "2026-12-22",
@@ -3653,18 +4049,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813319018.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天又是银行石油拉指数，个股5000家下跌",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318970.html"
     },
     {
       "date": "2026-12-22",
@@ -3701,18 +4085,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300394,1813318642.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "从最近走势，在看成交量，今天人气榜前10，就剩下一根独苗了，大资金都休息准备过年",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318621.html"
     },
     {
       "date": "2026-12-22",
@@ -3778,18 +4150,6 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
-      "text": "明天抄底科技",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "抄底",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318389.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
       "text": "明天创业板跌4个点",
       "direction": 0,
       "chase": false,
@@ -3845,18 +4205,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,zssz399001,1813318124.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "大A知道晚上美股会跌，所以今天．．．．",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318095.html"
     },
     {
       "date": "2026-12-22",
@@ -3933,18 +4281,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "49790 道琼斯开盘拉升~~~哈哈哈哈",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813317697.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "1000元本的应该还有人在吧……",
       "direction": 0,
@@ -3977,18 +4313,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178602"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "缺钱闹的[偷笑]",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813317364.html"
     },
     {
       "date": "2026-12-22",
@@ -4029,18 +4353,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "慌啥子吗，慢慢来",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316973.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "一个小作文就干费了？都不出来辟谣吗",
       "direction": 0,
@@ -4049,18 +4361,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813316966.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "不发k线图，发些不相干的图，管她干嘛",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316848.html"
     },
     {
       "date": "2026-12-22",
@@ -4149,18 +4449,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "不知道时候才能学会多一些耐心，少一些贪婪，或许这是终身课题。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316356.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "@妙想美国禁止出口最先进芯片，从算力产业项目配套的角度看，影响兆易创新的营收和利",
       "direction": 0,
@@ -4169,18 +4457,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813316352.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天十字星，后天十字星，再后天还是十字星……本周十字星",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316326.html"
     },
     {
       "date": "2026-12-22",
@@ -4293,18 +4569,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "宽基再度爆量，指数个股再度大跌，这种一正一负反背现象，足以证明市场的分裂景象，股",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315512.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "尽快跌回100块，我买3000股",
       "direction": 0,
@@ -4313,18 +4577,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300394,1813315509.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "空仓就对了，老美加息周期！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315463.html"
     },
     {
       "date": "2026-12-22",
@@ -4337,30 +4589,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178591"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "现在投资者都胆战心惊，这种跌幅，就是机构要利用大家心理恐惧，把刚进来的投资者都吓",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315114.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今天大盘资本市场分析，穷人区资金流入，富人区资金流出，天理何在？",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315085.html"
     },
     {
       "date": "2026-12-22",
@@ -4412,30 +4640,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天稳稳的继续下杀",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314729.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "好多人都说明天大涨",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "大涨",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314547.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "他奶奶的，炒股现在都炒到国仇家恨了",
@@ -4481,18 +4685,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178586"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "这走势天下无敌",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314287.html"
     },
     {
       "date": "2026-12-22",
@@ -4581,18 +4773,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "故事都是资金讲出来的，上涨的时候，天天利好，下跌压盘的时候，天天利空吓唬散户。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "上涨、下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813313736.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "下一个平台，三百多吧",
       "direction": 0,
@@ -4664,18 +4844,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "明天3578了。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178581"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "明天还会跌吗，，，我有点坚持不住了，想卖了，感觉拿不住了，好累",
@@ -4721,18 +4889,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,002463,1813313256.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "板板正正拉就行了，非他妈砸，还各种理由",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178580"
     },
     {
       "date": "2026-12-22",
@@ -4798,18 +4954,6 @@
       "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
-      "text": "高唱凯歌，埋葬大A",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178577"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
       "text": "主力昨天拉没人跟啊，心寒了今天就往死了砸",
       "direction": 0,
       "chase": false,
@@ -4817,18 +4961,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180160"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "之前说守住3800就是胜利，后来又说守住3700就是胜利，现在又说守住3600还是胜利，原来我们一直都在胜利的啊",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178575"
     },
     {
       "date": "2026-12-22",
@@ -4880,18 +5012,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "明天在跌破我的预期价格 我就割肉了 我认输 没办法",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "割肉、割肉",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178573"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "存储",
       "text": "没有科创50指数拖着，这股恐怕已经70块了吧",
@@ -4913,18 +5033,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813312215.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "为了圣诞节，收割了散户半年！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178570"
     },
     {
       "date": "2026-12-22",
@@ -4952,30 +5060,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "$二六三 sz002467$ 吃小亏勿大亏。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178566"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "看下个股吧，还拉指数意义何在？",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813311765.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
       "text": "终于知道他为什么释放融资盘了。结果是给他接盘",
@@ -4988,18 +5072,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "今天去13楼结果还有18层地狱！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178564"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "光通信",
       "text": "英伟达今晚微跌，明天又有正当理由下跌了",
@@ -5009,18 +5081,6 @@
       "novice": false,
       "evidence": "下跌",
       "url": "https://guba.eastmoney.com/news,300394,1813311353.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3550点在说",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813311343.html"
     },
     {
       "date": "2026-12-22",
@@ -5081,18 +5141,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813310845.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天定会破六。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813310780.html"
     },
     {
       "date": "2026-12-22",
@@ -5470,18 +5518,6 @@
       "date": "2026-12-22",
       "platform": "taoguba",
       "topic": "国产算力",
-      "text": "芯片供应偏紧，本土算力方案加速补位。2. 海光信息 ：服务器 CPU、DCU 协处理器，是高",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://www.tgb.cn/quotes/sh688041"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "taoguba",
-      "topic": "国产算力",
       "text": "产业趋势的参考。一、算力芯片：5 家1. 寒武纪 ：云端 AI 芯片，高端 AI 芯片供应",
       "direction": 0,
       "chase": false,
@@ -5489,6 +5525,18 @@
       "novice": false,
       "evidence": "",
       "url": "https://www.tgb.cn/quotes/sh688256"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "芯片供应偏紧，本土算力方案加速补位。2. 海光信息 ：服务器 CPU、DCU 协处理器，是高",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
     },
     {
       "date": "2026-12-22",
@@ -5518,30 +5566,6 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "光通信",
-      "text": "今天海外链搞得跟明天要关门了一样，不要命的跑",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813307421.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "最终回到20块钱！哪来哪去！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813307380.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
       "text": "即使跌那么多，5年还有15倍。。。",
       "direction": 0,
       "chase": false,
@@ -5560,43 +5584,7 @@
       "panic": false,
       "novice": false,
       "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813307230.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "没完没了了跌这么多，连个公告也没有了，真的恶心。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306867.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "有点像18年光伏",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306819.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "土匪的目标很明确几个交易日砸到200",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306701.html"
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813307230.html"
     },
     {
       "date": "2026-12-22",
@@ -5625,30 +5613,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "新一轮的暴跌开始了，最短的时间砸到200",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "暴跌",
-      "url": "https://guba.eastmoney.com/news,300308,1813306500.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "我还是老话，一个代工厂股价400！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306361.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "再跌准备认亏清仓了",
       "direction": -1,
@@ -5657,18 +5621,6 @@
       "novice": false,
       "evidence": "清仓、清仓",
       "url": "https://guba.eastmoney.com/news,603986,1813306125.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "还是那句话，不到377，一股不要买",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305878.html"
     },
     {
       "date": "2026-12-22",
@@ -5685,18 +5637,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "买基金前，先用AI查清基金经理4—6月的操作：买过光模块，或减过茅台，直接拉黑！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305830.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "抱团的走一波",
       "direction": 0,
@@ -5705,18 +5645,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,002463,1813305806.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "200短期难。毕竟还是有业绩支撑，跌到200下一轮行情也会再涨",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305749.html"
     },
     {
       "date": "2026-12-22",
@@ -5733,18 +5661,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "1.年底公司要算账，目前的形势大家有目共睹，大部分是不好过日子的，利空！2.AI",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305608.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "走的比科创50指数都差，基本是废了",
       "direction": 0,
@@ -5753,18 +5669,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,688256,1813305490.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "这股有什么问题，这市场里是老大级别的",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305458.html"
     },
     {
       "date": "2026-12-22",
@@ -5789,18 +5693,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,zssz399006,1813305263.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "还是贵，再跌一半",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305199.html"
     },
     {
       "date": "2026-12-22",
@@ -5865,18 +5757,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "周三，上证指数继续下跌！短线操作不建议！",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813304898.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "来个跌停秀秀实力",
       "direction": -1,
@@ -5909,30 +5789,6 @@
       "novice": false,
       "evidence": "阴跌",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180144"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "我身边很多人今天上午都清仓了",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "清仓、清仓",
-      "url": "https://guba.eastmoney.com/news,300308,1813304417.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "看夜盘明天又是暴击",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813304047.html"
     },
     {
       "date": "2026-12-22",
@@ -6057,18 +5913,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "暗盘比3点钟又跌了15块",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813302900.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "账上那么多现金，为啥不拿20亿出来回购注销股份，提振信心",
       "direction": 0,
@@ -6077,11 +5921,815 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,600183,1813302772.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "大家都不用过年了，民不聊生",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9282&tid=159447"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "我发现买这破票还不如买嘉立创",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813302575.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "跟大家说，油价飙升，明天套的不深的赶紧跑",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399001,1813302439.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每年圣诞节都是跌，大家快跑。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180140"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "估计明天就把27号那根大阳线打回原形",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180139"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "的资本，涨不跟，跌遥遥领先",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813301928.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "啥时间回到九十，俺买一手试试水",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813301835.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "明天如果不能高开高走就不能拿，也不能接盘",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813301728.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "明天不得跌停创业板",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180137"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "心供给方，生态兼容性是它的差异化。2.  寒武纪 ：云端 AI 加速芯片自研厂商，面向训练",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688256"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "算力芯片与整机：今天就要能用的算力1.  海光信息 ：国产 CPU 与 DCU 双线布局，是",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "别傻傻地认为跌多了就会上涨，要知道跌破一元会退市的。",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "上涨",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813301648.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "辣鸡下跌遥遥领先",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "下跌",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180136"
     }
   ],
   "intraday_posts": [
     {
       "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "今天回到家，煮了点面吃，一边吃面一边哭，泪水滴落在碗里，没有开灯",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813328982.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "当初记得有媒体总说，别光站在那里，要站在光里！现在好了，高位买的估计现在都光着站",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328882.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "一千家都是红的，为啥不买呢？是不喜欢嘛",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180191"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "估计再下跌50%都不便宜",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "下跌",
+      "url": "https://guba.eastmoney.com/news,300308,1813328829.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "达子这个正主都没怎么跌，我们跌个啥？还有他们前几天涨了10几个点了，我们连续跌了",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328811.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "3月6号原油上次86美金，宝丰能源28.34",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813328437.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "为什么买的总是一买就大跌，超低的跌，追趋势的跌，长期持仓还是跌。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813328366.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "相比科技股，我宁愿买妖股，反而妖股还亏不了，买科技股是腰斩，腰斩，再腰斩。",
+      "direction": 0,
+      "chase": false,
+      "panic": true,
+      "novice": false,
+      "evidence": "腰斩",
+      "url": "https://guba.eastmoney.com/news,300308,1813328297.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "明天必定逆势做局下套，美国加息周期，AI企业自由现金流撑不住，科技股压根就不便宜，人心惶惶。天不时地不利。自求保命",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178652"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "人气终于在100以后了，那就对了，什么时候人气在500-600就差不多了，先看到",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813328027.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "什么时候觉醒",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327960.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "国家队，各机构主力好好睁开你们的狗眼看看美股纳斯达克，人家前几天连续大涨了 7-8 个点，今晚也没怎么跌啊！现在还在努力的拉回来[辣眼睛]不",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "大涨",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178650"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "明年5元以下的股会不会都退市",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813327809.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "时间会证明算力和光模块的",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327770.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "如果回到200以下，大概率是黄金坑~~~我再买点",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "黄金坑",
+      "url": "https://guba.eastmoney.com/news,603986,1813327470.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "现在美股光模块大跌11%",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327467.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "今天冬至，主力要吃饺子要韭菜馅，懂的，所以先剁（抱高）再割",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327328.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "macd还是红的有啥说法吗",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813327264.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "20年前没A1，老百姓挣钱更容易",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813327222.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "美股科技涨你大跌，美股科技跌你野跌，你就是一坨使",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327127.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "马的，已经2.5折了，还要抱着杀！这是要让所有韭菜都家破人亡",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813327050.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "前几天还说愿意？怎么又不同意芯片出口？什么意思啊",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813326954.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "国产算力",
+      "text": "还去给茅台争股王吗？",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,688256,1813326856.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "要买就买纳指",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178640"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "看没看到，一个月只有五根绿柱？臭不要脸",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178638"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "稀土法案抓紧搬出来",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178637"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "投资选错国家，投一百年也是白干。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178636"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "这样一看，是不是光站在那里了？",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813326265.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "20个跌停什么价",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,603986,1813326221.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "PCB与电子材料",
+      "text": "达子今晚竟然没跌停。。。那我们白天跌停算什么？？？白跌了。。。为了不白跌和脸面。",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,600183,1813326142.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "A股啊10年磨一剑，现在可好比10年前还低",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180184"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "只要明天来个大阳线，又有人说924的。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178635"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "站在山顶的人，不晓得风大不大。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813326028.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "要教育子女不要投资A股了，价值投资首选纳斯达克",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180183"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "MD砂仁猪心",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325880.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每次都大忽悠“喊狼来了”，这真的很令人失望！！！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178634"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "明天过160。大红大紫。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325829.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "今天冬至买了盘绿色的菲菜饺子",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325696.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "这波对美国必须反制，停止向美国出口光模块，光纤，高端PCB！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325583.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "最多只值50元",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325514.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "光通信",
+      "text": "22亿居流入前三，新易盛-32.42亿、 中际旭创 -31.39亿、东山精密-20.99亿居",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sz300308"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "电子通信计算机，这些科技股，注定的趋势，不要去怀疑。大家赶快去医药，尤其传统医药",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325402.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每年12月底–1月初，暴跌",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "暴跌",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180182"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "芯片半导体伪科技股雪上加霜",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325352.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "明天2199",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813325301.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "国产算力",
+      "text": "反弹到千元居然没多少人出手！惜筹可敬！人气龙头可影响大巿情绪！",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "反弹",
+      "url": "https://guba.eastmoney.com/news,688256,1813325234.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "一个多月的平台跌破了，支撑变压力了，还有人说明天反包，真的不知道这些人脑子长在哪",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325183.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "漂亮国光通信模块跌幅第一！",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813325097.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "Lumentum英伟达连涨三天我们就开始连跌三天了今天L大跌英大跌那我们明天岂不",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813325055.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "赢钱的大资金大佬半年前都走光光了他们现在就张着大盆口在旁边看戏了并随时准备吸带血筹码！！中国散户股民太可怜被它们哨子一吹就拼命往里冲接它们手",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178631"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "你们觉得明天3600守得住吗wb-2-2",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178630"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "PCB与电子材料",
+      "text": "这是个什么，英伟达涨的时候他不跟，一点坏消息就跌停，这是个不健康的市场",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "跌停",
+      "url": "https://guba.eastmoney.com/news,002463,1813324953.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "趋势不变100块下面",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813324843.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "光通信",
+      "text": "股用真金白银投票：新易盛-11.06%、 中际旭创 -9.91%（成交额全A第一）、天孚通信",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sz300308"
+    },
+    {
+      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "别慌，这就是慢牛",
@@ -6179,18 +6827,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "$上证指数(SH000001)$",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323679.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "你被拖后腿了",
       "direction": 0,
@@ -6251,18 +6887,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "珍惜生命远离股市，警钟长鸣！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323330.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "今晚美盘纳指、费半、各大科技巨头全面暴跌，生益股东们，请备好纸巾，九点半准时开哭",
       "direction": -1,
@@ -6271,30 +6895,6 @@
       "novice": false,
       "evidence": "暴跌",
       "url": "https://guba.eastmoney.com/news,600183,1813323213.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "全网都在说假摔，那就真摔一下",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323193.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "撑死你们韭菜饺子，拿去吧",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323165.html"
     },
     {
       "date": "2026-12-22",
@@ -6319,18 +6919,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180181"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "横久必跌，下杀开始了，趋势形成了已经",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323045.html"
     },
     {
       "date": "2026-12-22",
@@ -6371,18 +6959,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今年就这样了，别无他法。破位向下。看明年能不能反转",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "破位",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813323021.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "这不纯纯臭gs一坨吗短期看300，长期看30",
       "direction": 0,
@@ -6418,18 +6994,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "提前几天就说了，大雪纷飞，冬至将近，懂的都懂。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322880.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "恶心至极，当然，我说的是股市",
@@ -6455,18 +7019,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3255左右就是底",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322703.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "早上冲高没有走，跌两个多点的时候果断清仓了！幸好管住手没有中途接回来，现在看美股",
       "direction": -1,
@@ -6475,54 +7027,6 @@
       "novice": false,
       "evidence": "清仓、清仓",
       "url": "https://guba.eastmoney.com/news,300394,1813322683.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "祖训……不要玩股票！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322664.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "春节后一个月会有行情，现在无任何行情，大家歇一歇",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322654.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天如果包不了今天的阴线就清仓，这个星期站不3690也清仓，两个条件必须都达到，",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "清仓、清仓",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322639.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "感觉今天是诱空，故意破位，吓走一波冬至韭菜，今晚纳指低开高走，明天韩日大幅高开，",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "破位",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322379.html"
     },
     {
       "date": "2026-12-22",
@@ -6547,30 +7051,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178620"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "东西必将成为长期翘翘板态势，难以同频共振双子星",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322115.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "这是选择方向了吗",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813322044.html"
     },
     {
       "date": "2026-12-22",
@@ -6600,13 +7080,13 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
-      "text": "OpenAI估算，在处理相同流量时，GPT-Ada编写的软件有望将1亿美元的硬件",
+      "text": "这是选择方向了吗",
       "direction": 0,
       "chase": false,
       "panic": false,
       "novice": false,
       "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321985.html"
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813322000.html"
     },
     {
       "date": "2026-12-22",
@@ -6683,18 +7163,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3540真的要来了吗？之前评价的3540-3698，稍微评价高了，修改一下，35",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321685.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "能A上去不A下来的，目前在a股似乎只有一个茅台。。。没有第二个！",
       "direction": 0,
@@ -6767,18 +7235,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "所谓牛伞就是就是乱中取胜脚底猪油涂满我在《龙虎榜扒完我倒吸凉气：章盟主带头跑路，",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813321231.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "刚才听了恩公的直播，这次硬件端应该全完了！连达爹都要被大模型搞四了！！这些光模块",
       "direction": 0,
@@ -6823,6 +7279,18 @@
       "novice": false,
       "evidence": "暴跌",
       "url": "https://guba.eastmoney.com/news,600183,1813321048.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "图纸变成实物，那也只是一张 PPT。还有 海光信息 、寒武纪、龙芯中科，是做芯片 “大脑”",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
     },
     {
       "date": "2026-12-22",
@@ -6923,18 +7391,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天天王老子来了也是低开",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813320582.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "以为英伟达要跌20个点呢",
       "direction": 0,
@@ -7019,18 +7475,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "PCB与电子材料",
-      "text": "按大A白天跌幅，达子晚上怎么不得跌七八个点。。。感觉比预期中强啊，今晚不会翻红吧",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,600183,1813320196.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "我们小散不要站在光里了，已经光着了，现在光着还有人看，以后光着也没人看了。",
       "direction": 0,
@@ -7075,18 +7519,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178610"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "前几天美股连续大涨三天都没跟顺势而上",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "大涨",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319754.html"
     },
     {
       "date": "2026-12-22",
@@ -7151,18 +7583,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今天跌的不应该，明天跌的顺理成章",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319277.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "明天，寒王将强势崛起！相信寒王",
       "direction": 0,
@@ -7199,18 +7619,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "市值排名前十万一10合计约20万亿，拉升1%不足以护盘。更有效并建立信心的方式可",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319117.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "暴风雨来临前的宁静，我是美女大学生明天让我先走，爱你们哟",
       "direction": 0,
@@ -7219,18 +7627,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813319114.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "老美好不容易跌下来的，三天涨回去了，我们好不容易涨两天，得用十天半月砸。中国股市",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813319112.html"
     },
     {
       "date": "2026-12-22",
@@ -7255,18 +7651,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813319018.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天又是银行石油拉指数，个股5000家下跌",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318970.html"
     },
     {
       "date": "2026-12-22",
@@ -7303,18 +7687,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300394,1813318642.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "从最近走势，在看成交量，今天人气榜前10，就剩下一根独苗了，大资金都休息准备过年",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318621.html"
     },
     {
       "date": "2026-12-22",
@@ -7380,18 +7752,6 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
-      "text": "明天抄底科技",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "抄底",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318389.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
       "text": "明天创业板跌4个点",
       "direction": 0,
       "chase": false,
@@ -7447,18 +7807,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,zssz399001,1813318124.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "大A知道晚上美股会跌，所以今天．．．．",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813318095.html"
     },
     {
       "date": "2026-12-22",
@@ -7535,18 +7883,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "49790 道琼斯开盘拉升~~~哈哈哈哈",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813317697.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "1000元本的应该还有人在吧……",
       "direction": 0,
@@ -7579,18 +7915,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178602"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "缺钱闹的[偷笑]",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813317364.html"
     },
     {
       "date": "2026-12-22",
@@ -7631,18 +7955,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "慌啥子吗，慢慢来",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316973.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "一个小作文就干费了？都不出来辟谣吗",
       "direction": 0,
@@ -7651,18 +7963,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813316966.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "不发k线图，发些不相干的图，管她干嘛",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316848.html"
     },
     {
       "date": "2026-12-22",
@@ -7751,18 +8051,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "不知道时候才能学会多一些耐心，少一些贪婪，或许这是终身课题。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316356.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "@妙想美国禁止出口最先进芯片，从算力产业项目配套的角度看，影响兆易创新的营收和利",
       "direction": 0,
@@ -7771,18 +8059,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813316352.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天十字星，后天十字星，再后天还是十字星……本周十字星",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813316326.html"
     },
     {
       "date": "2026-12-22",
@@ -7895,18 +8171,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "宽基再度爆量，指数个股再度大跌，这种一正一负反背现象，足以证明市场的分裂景象，股",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315512.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "尽快跌回100块，我买3000股",
       "direction": 0,
@@ -7915,18 +8179,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300394,1813315509.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "空仓就对了，老美加息周期！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315463.html"
     },
     {
       "date": "2026-12-22",
@@ -7939,30 +8191,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178591"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "现在投资者都胆战心惊，这种跌幅，就是机构要利用大家心理恐惧，把刚进来的投资者都吓",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315114.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "今天大盘资本市场分析，穷人区资金流入，富人区资金流出，天理何在？",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813315085.html"
     },
     {
       "date": "2026-12-22",
@@ -8014,30 +8242,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天稳稳的继续下杀",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314729.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "好多人都说明天大涨",
-      "direction": 1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "大涨",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314547.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
       "text": "他奶奶的，炒股现在都炒到国仇家恨了",
@@ -8083,18 +8287,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178586"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "这走势天下无敌",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813314287.html"
     },
     {
       "date": "2026-12-22",
@@ -8183,18 +8375,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "故事都是资金讲出来的，上涨的时候，天天利好，下跌压盘的时候，天天利空吓唬散户。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "上涨、下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813313736.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "下一个平台，三百多吧",
       "direction": 0,
@@ -8266,18 +8446,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "明天3578了。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178581"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "明天还会跌吗，，，我有点坚持不住了，想卖了，感觉拿不住了，好累",
@@ -8323,18 +8491,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,002463,1813313256.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "板板正正拉就行了，非他妈砸，还各种理由",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178580"
     },
     {
       "date": "2026-12-22",
@@ -8400,18 +8556,6 @@
       "date": "2026-12-22",
       "platform": "sina",
       "topic": "大盘",
-      "text": "高唱凯歌，埋葬大A",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178577"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
       "text": "主力昨天拉没人跟啊，心寒了今天就往死了砸",
       "direction": 0,
       "chase": false,
@@ -8419,18 +8563,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180160"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "之前说守住3800就是胜利，后来又说守住3700就是胜利，现在又说守住3600还是胜利，原来我们一直都在胜利的啊",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178575"
     },
     {
       "date": "2026-12-22",
@@ -8482,18 +8614,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "明天在跌破我的预期价格 我就割肉了 我认输 没办法",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "割肉、割肉",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178573"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "存储",
       "text": "没有科创50指数拖着，这股恐怕已经70块了吧",
@@ -8515,18 +8635,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,300308,1813312215.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "为了圣诞节，收割了散户半年！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178570"
     },
     {
       "date": "2026-12-22",
@@ -8554,30 +8662,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "$二六三 sz002467$ 吃小亏勿大亏。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178566"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "看下个股吧，还拉指数意义何在？",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813311765.html"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "大盘",
       "text": "终于知道他为什么释放融资盘了。结果是给他接盘",
@@ -8590,18 +8674,6 @@
     },
     {
       "date": "2026-12-22",
-      "platform": "sina",
-      "topic": "大盘",
-      "text": "今天去13楼结果还有18层地狱！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.sina.cn/?s=thread&bid=9279&tid=6178564"
-    },
-    {
-      "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "光通信",
       "text": "英伟达今晚微跌，明天又有正当理由下跌了",
@@ -8611,18 +8683,6 @@
       "novice": false,
       "evidence": "下跌",
       "url": "https://guba.eastmoney.com/news,300394,1813311353.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "3550点在说",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813311343.html"
     },
     {
       "date": "2026-12-22",
@@ -8683,18 +8743,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,603986,1813310845.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "明天定会破六。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813310780.html"
     },
     {
       "date": "2026-12-22",
@@ -9072,18 +9120,6 @@
       "date": "2026-12-22",
       "platform": "taoguba",
       "topic": "国产算力",
-      "text": "芯片供应偏紧，本土算力方案加速补位。2. 海光信息 ：服务器 CPU、DCU 协处理器，是高",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://www.tgb.cn/quotes/sh688041"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "taoguba",
-      "topic": "国产算力",
       "text": "产业趋势的参考。一、算力芯片：5 家1. 寒武纪 ：云端 AI 芯片，高端 AI 芯片供应",
       "direction": 0,
       "chase": false,
@@ -9091,6 +9127,18 @@
       "novice": false,
       "evidence": "",
       "url": "https://www.tgb.cn/quotes/sh688256"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "芯片供应偏紧，本土算力方案加速补位。2. 海光信息 ：服务器 CPU、DCU 协处理器，是高",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
     },
     {
       "date": "2026-12-22",
@@ -9120,30 +9168,6 @@
       "date": "2026-12-22",
       "platform": "eastmoney",
       "topic": "光通信",
-      "text": "今天海外链搞得跟明天要关门了一样，不要命的跑",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813307421.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "最终回到20块钱！哪来哪去！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813307380.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
       "text": "即使跌那么多，5年还有15倍。。。",
       "direction": 0,
       "chase": false,
@@ -9162,43 +9186,7 @@
       "panic": false,
       "novice": false,
       "evidence": "",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813307230.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "没完没了了跌这么多，连个公告也没有了，真的恶心。",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306867.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "有点像18年光伏",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306819.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "土匪的目标很明确几个交易日砸到200",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306701.html"
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813307230.html"
     },
     {
       "date": "2026-12-22",
@@ -9227,30 +9215,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "新一轮的暴跌开始了，最短的时间砸到200",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "暴跌",
-      "url": "https://guba.eastmoney.com/news,300308,1813306500.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "我还是老话，一个代工厂股价400！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813306361.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "存储",
       "text": "再跌准备认亏清仓了",
       "direction": -1,
@@ -9259,18 +9223,6 @@
       "novice": false,
       "evidence": "清仓、清仓",
       "url": "https://guba.eastmoney.com/news,603986,1813306125.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "还是那句话，不到377，一股不要买",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305878.html"
     },
     {
       "date": "2026-12-22",
@@ -9287,18 +9239,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "买基金前，先用AI查清基金经理4—6月的操作：买过光模块，或减过茅台，直接拉黑！",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305830.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "抱团的走一波",
       "direction": 0,
@@ -9307,18 +9247,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,002463,1813305806.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "200短期难。毕竟还是有业绩支撑，跌到200下一轮行情也会再涨",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305749.html"
     },
     {
       "date": "2026-12-22",
@@ -9335,18 +9263,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "1.年底公司要算账，目前的形势大家有目共睹，大部分是不好过日子的，利空！2.AI",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305608.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "国产算力",
       "text": "走的比科创50指数都差，基本是废了",
       "direction": 0,
@@ -9355,18 +9271,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,688256,1813305490.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "这股有什么问题，这市场里是老大级别的",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305458.html"
     },
     {
       "date": "2026-12-22",
@@ -9391,18 +9295,6 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,zssz399006,1813305263.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "还是贵，再跌一半",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813305199.html"
     },
     {
       "date": "2026-12-22",
@@ -9467,18 +9359,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "大盘",
-      "text": "周三，上证指数继续下跌！短线操作不建议！",
-      "direction": -1,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "下跌",
-      "url": "https://guba.eastmoney.com/news,zssh000001,1813304898.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "光通信",
       "text": "来个跌停秀秀实力",
       "direction": -1,
@@ -9511,30 +9391,6 @@
       "novice": false,
       "evidence": "阴跌",
       "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180144"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "我身边很多人今天上午都清仓了",
-      "direction": -1,
-      "chase": false,
-      "panic": true,
-      "novice": false,
-      "evidence": "清仓、清仓",
-      "url": "https://guba.eastmoney.com/news,300308,1813304417.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "看夜盘明天又是暴击",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813304047.html"
     },
     {
       "date": "2026-12-22",
@@ -9659,18 +9515,6 @@
     {
       "date": "2026-12-22",
       "platform": "eastmoney",
-      "topic": "光通信",
-      "text": "暗盘比3点钟又跌了15块",
-      "direction": 0,
-      "chase": false,
-      "panic": false,
-      "novice": false,
-      "evidence": "",
-      "url": "https://guba.eastmoney.com/news,300308,1813302900.html"
-    },
-    {
-      "date": "2026-12-22",
-      "platform": "eastmoney",
       "topic": "PCB与电子材料",
       "text": "账上那么多现金，为啥不拿20亿出来回购注销股份，提振信心",
       "direction": 0,
@@ -9679,11 +9523,167 @@
       "novice": false,
       "evidence": "",
       "url": "https://guba.eastmoney.com/news,600183,1813302772.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "大家都不用过年了，民不聊生",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9282&tid=159447"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "存储",
+      "text": "我发现买这破票还不如买嘉立创",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,603986,1813302575.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "跟大家说，油价飙升，明天套的不深的赶紧跑",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,zssz399001,1813302439.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "每年圣诞节都是跌，大家快跑。",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180140"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "估计明天就把27号那根大阳线打回原形",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180139"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "的资本，涨不跟，跌遥遥领先",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813301928.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "啥时间回到九十，俺买一手试试水",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300394,1813301835.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "光通信",
+      "text": "明天如果不能高开高走就不能拿，也不能接盘",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.eastmoney.com/news,300308,1813301728.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "明天不得跌停创业板",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180137"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "心供给方，生态兼容性是它的差异化。2.  寒武纪 ：云端 AI 加速芯片自研厂商，面向训练",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688256"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "taoguba",
+      "topic": "国产算力",
+      "text": "算力芯片与整机：今天就要能用的算力1.  海光信息 ：国产 CPU 与 DCU 双线布局，是",
+      "direction": 0,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "",
+      "url": "https://www.tgb.cn/quotes/sh688041"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "eastmoney",
+      "topic": "大盘",
+      "text": "别傻傻地认为跌多了就会上涨，要知道跌破一元会退市的。",
+      "direction": 1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "上涨",
+      "url": "https://guba.eastmoney.com/news,zssz399006,1813301648.html"
+    },
+    {
+      "date": "2026-12-22",
+      "platform": "sina",
+      "topic": "大盘",
+      "text": "辣鸡下跌遥遥领先",
+      "direction": -1,
+      "chase": false,
+      "panic": false,
+      "novice": false,
+      "evidence": "下跌",
+      "url": "https://guba.sina.cn/?s=thread&bid=9394&tid=1180136"
     }
   ],
   "update": {
     "ok": true,
-    "attempted_at": "2026-12-22T23:12:36.382205+08:00",
+    "attempted_at": "2026-12-22T23:51:28.730069+08:00",
     "message": "采集完成；三维独立展示，不合成情绪总分"
   },
   "schedule": "独立任务：北京时间工作日09:00—15:30每30分钟云端采集，16:15补充收盘快照；GitHub排队可能延迟。页面刷新仅重读已发布快照。",
